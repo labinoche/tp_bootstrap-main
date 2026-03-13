@@ -1,0 +1,196 @@
+
+body {
+    background: #05070b;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+    color: #ffffff;
+}
+
+.section-padding {
+    padding: 60px 0;
+}
+
+.navbar {
+    backdrop-filter: blur(8px);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.navbar-brand:hover {
+    color: #f8f9fa;
+}
+
+.nav-link {
+    color: #ffffff;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.active {
+    color: #0d6efd;
+}
+
+
+.hero {
+    min-height: 80vh;
+    background: url("img/banniere.jpg") center/cover no-repeat;
+    position: relative;
+    color: #ffffff;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+
+.hero-small {
+    min-height: 45vh;
+    background: url("img/banniere.jpg") center/cover no-repeat;
+    position: relative;
+    color: #ffffff;
+}
+
+.hero-small::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-small .hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    color: #ffffff;
+}
+
+.card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.card p {
+    font-size: 0.95rem;
+}
+
+.card img {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.card .btn {
+    margin-top: 0.5rem;
+}
+
+
+.card-hover:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    transition: all 0.3s ease;
+}
+
+
+.pricing-card h4 {
+    font-size: 1.6rem;
+    margin-top: 1rem;
+    font-weight: 700;
+}
+
+
+
+.stats h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.testimonial {
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+
+.team-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+}
+
+
+.footer {
+    background: #020308;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer a {
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.footer a:hover {
+    color: #0d6efd;
+}
+
+
+.form-control,
+.form-select {
+    background-color: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+
+
+@media (max-width: 767.98px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+}
